@@ -1,0 +1,12 @@
+Label,Replace by
+block-chain,blockchain
+block chain,blockchain
+blockchains,blockchain
+cyber security,cybersecurity
+cyber-security,cybersecurity
+cyber security,cybersecurity
+decision-making,decision making
+machine-learning,machine learning
+computer forensics,digital forensics
+smart contract,smart contracts
+computer crime,cybercrime
